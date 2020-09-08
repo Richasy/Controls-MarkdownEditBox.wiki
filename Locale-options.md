@@ -16,6 +16,8 @@ If you happen to need simplified Chinese or English localization configuration, 
 
 to get the corresponding configuration.
 
+***Call `MyEditor.CurrentLocaleOptions`  to get current options.***
+
 ## Update
 
 `MarkdownEditBox` supports dynamic modification of localized configuration. 
